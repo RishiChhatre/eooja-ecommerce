@@ -1,6 +1,6 @@
 'use client';
 
-import { useCart } from '../lib/store';
+import { useCart } from '../../lib/store';
 import { useState } from 'react';
 import Link from 'next/link';
 import { CheckCircle, ChevronRight, Lock } from 'lucide-react';

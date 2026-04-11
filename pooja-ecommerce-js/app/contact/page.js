@@ -61,7 +61,7 @@ export default function ContactPage() {
               Looking for bulk orders or B2B supply? We offer special rates for temples, retailers, and distributors.
             </p>
             <a
-              href="tel:+919876543210"
+              href="tel:+919822720846"
               className="inline-flex items-center gap-2 bg-amber-500 text-white px-4 py-2 rounded-full text-sm font-sans font-semibold hover:bg-amber-400 transition-colors"
             >
               <Phone size={14} /> Call for Wholesale Enquiry
