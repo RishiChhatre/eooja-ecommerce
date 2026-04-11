@@ -1,11 +1,11 @@
 'use client';
 
 import { useParams } from 'next/navigation';
-import { products, useCart } from '../lib/store';
+import { products, useCart } from '../../../lib/store';
 import { useState } from 'react';
 import { ShoppingCart, Heart, Star, Shield, Truck, ArrowLeft, Check } from 'lucide-react';
 import Link from 'next/link';
-import ProductCard from '../components/ProductCard';
+import ProductCard from '../../../components/ProductCard';
 
 export default function ProductDetail() {
   const { id } = useParams();
